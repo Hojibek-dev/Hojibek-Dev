@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Hojibek Inomov 👋
 
-<!--
-**Hojibek-dev/Hojibek-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer
 
-Here are some ideas to get you started:
+I'm a passionate developer from Uzbekistan 🇺🇿
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently learning and building projects with:
+
+- HTML
+- CSS
+- JavaScript
+- Tailwind CSS
+- React (Learning)
+
+### 🎯 My Goals
+
+- Improve my frontend development skills
+- Build real-world projects
+- Learn React and modern web technologies
+- Become a professional Full Stack Developer
+
+### 🛠️ Technologies & Tools
+
+HTML | CSS | JavaScript | Tailwind CSS | Git | GitHub
+
+---
+
+*Always learning, always building.* 🚀
